@@ -13,7 +13,7 @@
   <h3><b><big><big>Hi, I'm Elias Hannoun</big></big></b></h3>
   -->
 
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&pause=1200&color=4B9BFF&center=true&vCenter=true&width=580&lines=Software+Developer;Full-Stack+%26+Backend+Systems;Cybersecurity+%26+Data-Driven+Software;Building+GazRadar+%26+Musiqa" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=32&pause=1200&color=4B9BFF&center=true&vCenter=true&width=650&lines=Software+Developer;Full-Stack+%26+Backend+Systems;Cybersecurity+%26+Data-Driven+Software;Building+GazRadar+%26+Musiqa" alt="Typing SVG" />
 
   <p>
     B.Eng. Software Engineering · Incoming M.Eng. Cybersecurity Engineering @ Concordia<br>
