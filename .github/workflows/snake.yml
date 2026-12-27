@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
   push:
     branches:
-    - main
+      - main
 
 jobs:
   generate:
-    permissions: 
+    permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -23,6 +23,30 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%230F172A&color_dots=%23ebedf0,%23dbeafe,%2393c5fd,%233b82f6,%231d4ed8
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23F8FAFC&color_dots=%23161b22,%230c2d6b,%231e40af,%232563eb,%234b9bff
+
+      - name: Add dark card background to snake SVG
+        run: |
+          python3 - << 'EOF'
+          import re, pathlib
+
+          p = pathlib.Path("dist/github-contribution-grid-snake-dark.svg")
+          svg = p.read_text()
+          m = re.search(r'<svg[^>]*viewBox="([^"]+)"[^>]*>', svg)
+          if m:
+              x, y, w, h = map(float, m.group(1).split())
+              pad = 14
+              nx, ny, nw, nh = x - pad, y - pad, w + pad * 2, h + pad * 2
+              tag = m.group(0)
+              tag = re.sub(r'viewBox="[^"]+"', f'viewBox="{nx} {ny} {nw} {nh}"', tag, count=1)
+              tag = re.sub(r'\bwidth="[^"]+"', f'width="{nw}"', tag, count=1)
+              tag = re.sub(r'\bheight="[^"]+"', f'height="{nh}"', tag, count=1)
+              rect = (
+                  f'<rect x="{nx + 1}" y="{ny + 1}" width="{nw - 2}" height="{nh - 2}" '
+                  f'rx="12" style="fill:#090E1A;stroke:#1E293B;stroke-width:1.5" />'
+              )
+              svg = svg[:m.start()] + tag + rect + svg[m.end():]
+              p.write_text(svg)
+          EOF
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
