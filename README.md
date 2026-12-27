@@ -114,15 +114,14 @@ Software Developer and Concordia Software Engineering graduate (B.Eng., Co-op), 
 
 <!-- Streak Stat/Card -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=elias-hannoun&theme=dark&hide_border=false&border=1E293B&border_radius=10&background=090E1A&ring=4B9BFF&fire=4B9BFF&currStreakLabel=4B9BFF&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=CBD5E1&dates=94A3B8&stroke=1E293B" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=elias-hannoun&theme=dark&hide_border=false&border=26334D&border_radius=10&background=0F172A&ring=4B9BFF&fire=4B9BFF&currStreakLabel=4B9BFF&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=CBD5E1&dates=94A3B8&stroke=1E293B" alt="GitHub Streak" />
 </div>
-
 
 <br>
 
 <!-- Contribution Snake -->
 <div align="center">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elias-hannoun/elias-hannoun/output/github-contribution-grid-snake-dark.svg?v=3" width="100%" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/elias-hannoun/elias-hannoun/output/github-contribution-grid-snake-dark.svg?v=4" width="100%" />
 </div>
 
 <!--
