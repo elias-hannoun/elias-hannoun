@@ -114,11 +114,7 @@ Software Developer and Concordia Software Engineering graduate (B.Eng., Co-op), 
 
 <!-- Streak Stat/Card -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=elias-hannoun&theme=dark&hide_border=true&background=00000000&ring=4B9BFF&fire=4B9BFF&currStreakLabel=4B9BFF&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=CBD5E1&dates=94A3B8&stroke=1E293B">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=elias-hannoun&theme=default&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&currStreakNum=0F172A&sideNums=0F172A&sideLabels=334155&dates=64748B&stroke=E2E8F0">
-    <img src="https://streak-stats.demolab.com/?user=elias-hannoun&theme=dark&hide_border=true&background=00000000&ring=4B9BFF&fire=4B9BFF&currStreakLabel=4B9BFF&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=CBD5E1&dates=94A3B8&stroke=1E293B" alt="GitHub Streak" />
-  </picture>
+  <img src="https://streak-stats.demolab.com/?user=elias-hannoun&theme=dark&hide_border=false&border=1E293B&border_radius=10&background=090E1A&ring=4B9BFF&fire=4B9BFF&currStreakLabel=4B9BFF&currStreakNum=F8FAFC&sideNums=F8FAFC&sideLabels=CBD5E1&dates=94A3B8&stroke=1E293B" alt="GitHub Streak" />
 </div>
 
 
