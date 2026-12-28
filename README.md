@@ -35,6 +35,19 @@ Software Developer and Concordia Software Engineering graduate (B.Eng., Co-op), 
 - **Focus:** Full-stack web applications, backend systems, cybersecurity, and data/AI tooling.
 - **Beyond the screen:** Graphic design, digital branding, and playing the guitar.
 
+<br>
+
+<!-- Terminal -->
+<details>
+  <summary><code>&gt;_</code> <b>Launch EliasOS Terminal</b> — <i>click to expand</i></summary>
+  <br>
+  <div align="center">
+    <a href="https://eliashannoun.com">
+      <img src="./assets/eliasos-terminal.svg" alt="EliasOS Terminal — Click to visit eliashannoun.com" width="740" />
+    </a>
+  </div>
+</details>
+
 ---
 
 ## Featured Projects
